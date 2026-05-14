@@ -10,3 +10,46 @@
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)
+
+---
+
+# 👋 About Me
+
+💡 Data Science student passionate about Machine Learning, Data Analytics, and AI-powered systems
+
+🚀 Building real-world projects using Python, SQL, React, Flask, and Scikit-learn
+
+📊 Interested in predictive analytics, forecasting systems, and data-driven decision making
+
+⚡ Currently working on EV Charging Demand Forecasting using geo data
+
+🤝 Open to collaborating on Data Science, Analytics, and ML projects
+
+---
+
+# 🚀 Featured Projects
+
+## Student Retention Risk Prediction System
+
+Built an end-to-end ML system using React + Flask to predict student dropout risk with interactive dashboards and real-time predictions.
+
+### Tech Used
+
+Python • Scikit-learn • Flask • React • SQL
+
+---
+
+## EV Charging Demand Forecasting
+
+Forecasting EV charging demand using geo and analytics data for Mumbai-based simulation.
+
+### Focus Areas
+
+Time Series Forecasting • Geo Analytics • Data Visualization • Machine Learning
+
+---
+
+# 🤝 Connect With Me
+
+[LinkedIn](https://www.linkedin.com/in/monish-gulati-87526929a)
+
